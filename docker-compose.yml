@@ -68,7 +68,7 @@ services:
     restart: "no"
 
   llm-mock:
-    image: ghcr.io/nash-dtvm/llm-mock:1.0.0
+    image: ghcr.io/nash-dtvm-public/llm-mock:1.0.0
     environment:
       MOCK_API_KEY: mock-dev-key
     ports:
